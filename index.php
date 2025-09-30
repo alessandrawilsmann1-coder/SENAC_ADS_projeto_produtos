@@ -265,7 +265,7 @@ include "conexao.php";
                 ?>
                 
                
-            </tbody>
+            </tbody>alterei aqui
             </table>
 
             <nav aria-label="Page navigation example">
